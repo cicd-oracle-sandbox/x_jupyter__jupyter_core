@@ -1,0 +1,4 @@
+upstream: https://github.com/jupyter/jupyter_core
+commit: e69a436529838dce8b41e6d4508f94930c87b559
+license: BSD-3-Clause
+Unmodified snapshot except that .github/workflows was emptied and .github/dependabot.yml was removed (so Dependabot does not open PRs in the sandbox).
